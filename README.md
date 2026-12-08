@@ -5,11 +5,9 @@
     <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=34&duration=1&pause=999999&color=9D00FF&center=true&vCenter=true&width=420&lines=Flowanny" alt="Flowanny" />
   </h1>
 
-  <!-- ALT BAŞLIK: DC: LEXPODD (KÜÇÜK & MOR-PEMBE) -->
+  <!-- ALT BAŞLIK: DC: LEXPODD (ORTA-KÜÇÜK & MOR-PEMBE) -->
   <p>
-    <sub>
-      <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=15&duration=1&pause=999999&color=D946EF&center=true&vCenter=true&width=260&lines=dc%3A+lexpoxdd" alt="dc: lexpoxdd" />
-    </sub>
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&duration=1&pause=999999&color=D946EF&center=true&vCenter=true&width=320&lines=dc%3A+lexpoxdd" alt="dc: lexpoxdd" />
   </p>
 
   <!-- ALT BAŞLIK 1 (NEON YEŞİL) -->
