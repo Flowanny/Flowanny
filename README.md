@@ -5,6 +5,13 @@
     <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=34&duration=1&pause=999999&color=9D00FF&center=true&vCenter=true&width=420&lines=Flowanny" alt="Flowanny" />
   </h1>
 
+  <!-- ALT BAŞLIK: DC: LEXPODD (KÜÇÜK & MOR-PEMBE) -->
+  <p>
+    <sub>
+      <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=15&duration=1&pause=999999&color=D946EF&center=true&vCenter=true&width=260&lines=dc%3A+lexpoxdd" alt="dc: lexpoxdd" />
+    </sub>
+  </p>
+
   <!-- ALT BAŞLIK 1 (NEON YEŞİL) -->
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=15&duration=2600&pause=900&color=00FF66&center=true&vCenter=true&width=720&lines=REVERSE+ENGINEERING+%26+WINDOWS+INTERNALS;ANTI-CHEAT+SYSTEMS+%26+USER-MODE+BYPASS;C%2B%2B+%7C+MEMORY+ANALYSIS+%7C+RUNTIME+TOOLING" alt="Typing Animation Primary" />
 
