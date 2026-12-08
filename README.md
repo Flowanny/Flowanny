@@ -9,7 +9,7 @@
 <br/><br/>
 
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=9D00FF)](https://github.com/Flowanny)
-[![Discord](https://img.shields.io/badge/DISCORD-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com)
+[![Discord](<https://discord.com/users/1402695711996248225>)](https://discord.com)
 
 </div>
 
