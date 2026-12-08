@@ -17,7 +17,7 @@
   <a href="https://github.com/flowanny">
     <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=00FF66" alt="GitHub" />
   </a>
-  <a href="https://discord.com">
+  <a href="https://discord.com/users/1402695711996248225">
     <img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
   <a href="https://example.com">
