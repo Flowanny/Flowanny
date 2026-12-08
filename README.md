@@ -1,37 +1,63 @@
 <div align="center">
 
-<h1>
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=32&duration=1&pause=999999&color=9D00FF&center=true&vCenter=true&width=400&lines=Flowanny" alt="Typing Animation" />
-</h1>
+  <!-- ANA BAŞLIK (FLOWANNY - MOR) -->
+  <h1>
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=34&duration=1&pause=999999&color=9D00FF&center=true&vCenter=true&width=420&lines=Flowanny" alt="Flowanny" />
+  </h1>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=00FF66&center=true&vCenter=true&width=650&lines=GAME+HACKING+%26+REVERSE+ENGINEERING;FIVEM+ENHANCEMENTS+%26+BYPASS+DEV;C%2B%2B+%7C+WINDOWS+INTERNALS+%7C+MEMORY+HACKING" alt="Typing Animation" />
+  <!-- ALT BAŞLIK 1 (NEON YEŞİL) -->
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=15&duration=2600&pause=900&color=00FF66&center=true&vCenter=true&width=720&lines=REVERSE+ENGINEERING+%26+WINDOWS+INTERNALS;ANTI-CHEAT+SYSTEMS+%26+USER-MODE+BYPASS;C%2B%2B+%7C+MEMORY+ANALYSIS+%7C+RUNTIME+TOOLING" alt="Typing Animation Primary" />
 
-<br/><br/>
+  <!-- ALT BAŞLIK 2 (CANLI MAVİ / MOR VURGU) -->
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=13&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=700&lines=Understanding+how+protections+detect+and+how+bypass+works;Low-level+debugging%2C+binary+inspection+%26+clean+tooling" alt="Typing Animation Secondary" />
 
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=9D00FF)](https://github.com/Flowanny)
-[![Discord](<https://discord.com/users/1402695711996248225>)](https://discord.com)
+  <br/><br/>
+
+  <!-- LİNKLER -->
+  <a href="https://github.com/flowanny">
+    <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=00FF66" alt="GitHub" />
+  </a>
+  <a href="https://discord.com">
+    <img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
+  <a href="https://example.com">
+    <img src="https://img.shields.io/badge/WEBSITE-0D1117?style=for-the-badge&logo=google-chrome&logoColor=9D00FF" alt="Website" />
+  </a>
 
 </div>
 
----
+<br/>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=20&duration=1&pause=999999&color=FF2A2A&center=true&vCenter=true&width=300&lines=01+%2F+ABOUT_ME" />
-</div>
+## Overview
 
-```cpp
-class Developer {
-public:
-    {
-  "username": "Flowanny",
-  "role": "Reverse Engineer & Game Modder",
-  "target": "FiveM Game Enhancements",
-  "specialty": "Anti-Cheat Analysis & Bypass",
-  "skills": "Memory Manipulation & Hooking",
-  "status": "Reversing binaries, bypassing limits."
-}
+Software developer focused on **reverse engineering**, **Windows internals**, **anti-cheat engineering**, and **user-mode bypass** research. Examining both defensive detection mechanisms and user-mode execution/evasion behavior provides a direct, practical understanding of how Windows binaries, hooks, and runtime checks operate under real conditions.
 
-    std::string status() {
-        return "Reversing binaries, bypassing limits.";
-    }
-};
+<br/>
+
+## Focus &amp; Capabilities
+
+| Area | What I Build &amp; Research |
+| :--- | :--- |
+| **Reverse Engineering &amp; Windows Internals** | Static/dynamic binary analysis, PE &amp; memory layouts, Windows process/thread mechanics, and debugging workflows |
+| **Anti-Cheat Engineering** | Runtime integrity checks, detection logic, telemetry/anomaly signals, and tamper-resistant client architecture |
+| **User-Mode Bypass** | User-mode hook &amp; check evasion, execution flow analysis, module/memory inspection, and custom tooling |
+
+<br/>
+
+## Technical Breakdown
+
+```text
+[ REVERSE ENGINEERING & WINDOWS INTERNALS ]
+├── Binary & disassembly analysis, structure inspection
+├── Windows user-mode internals, threads, modules & APIs
+└── Debugging, tracing & runtime behavior verification
+
+[ ANTI-CHEAT & USER-MODE BYPASS ]
+├── Detection logic, integrity checks & anti-tamper design
+├── User-mode bypass research & hook/check analysis
+└── Custom diagnostic & development utilities
+
+[ STACK & ENVIRONMENT ]
+├── Languages   :: C++ · C# · Python · TypeScript
+├── OS          :: Windows (User-Mode)
+└── Workflow    :: Visual Studio · VS Code · Git · Debuggers & Analysis Tools
